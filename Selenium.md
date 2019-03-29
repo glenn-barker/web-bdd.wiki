@@ -26,7 +26,7 @@ Another good reason is if the control in question is of sufficient complexity th
 
 There is some subjectivity here and it's up to you as to whether you prefer very large page objects that fully encapsulate the implementation of all complex controls contained within, or whether you prefer smaller page objects with specific implementation details of complex controls elsewhere.
 
-#### Explicit Waits
+## Explicit Waits
 Waits are used in any UI automation to increase overall stability and to reduce the brittleness of your test. Rather than failing a test if an element cannot be found right away, it's better to provide the ability to wait for an element in case it takes some time to load or to become available. (On the flip side, you do *not* want to use hard coded sleeps as this introduces unnecessary slowness and wait time into your automation.)
 
 `Selenium` already provides a `wait` mechanism along with some expected conditions, but as you find yourself coding the same boilerplate code to create these `wait` objects and pass in the appropriate timeouts over and over again, support for this has been rolled into the `SeleniumWrapper` class. If you need access to a `wait` object, simply reference the `wait` or `load_wait` (the former for shorter waits where it's generally expected that the page is already loaded and in a ready state, the latter when the page may still be loading and a longer timeout is desired) attributes from the `selenium` attribute that every page object has access to.
