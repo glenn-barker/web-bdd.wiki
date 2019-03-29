@@ -1,4 +1,3 @@
-# BDD
 [behave](https://github.com/behave/behave) is the module this framework uses for its behavior-driven development test implementation. Be sure to [read the behave docs](https://behave.readthedocs.io/en/latest/) so you know the basics of how `behave` expects things to be organized and also so you know how to kick off and run your test scenarios.
 
 ## Test Scenarios
