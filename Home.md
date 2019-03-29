@@ -1,0 +1,1 @@
+This wiki contains more in-depth documentation for the *web-bdd* framework.
