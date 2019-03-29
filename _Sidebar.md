@@ -1,8 +1,18 @@
 <ul>
-  <li>Top level page
+  <li>Home</li>
+  <li>BDD
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Test Scenarios and Features</li>
+      <li>Step Definitions</li>
+      <li>Test Setup and Fixtures</li>
+      <li>Framework Regression</li>
+    </ul>
+  </li>
+  <li>Selenium
+    <ul>
+      <li>Browser Instantiation and Teardown</li>
+      <li>Page Object Model and Element Locators</li>
+      <li>Explicit Waits</li>
     </ul>
   </li>
 </ul>
