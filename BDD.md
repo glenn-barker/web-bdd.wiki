@@ -1,0 +1,1 @@
+Below is a brief overview of some of the different parts of this framework, including how the code is organized and how common data structures and references are managed throughout test execution.
