@@ -2,7 +2,7 @@ As of the time of this writing, parallel execution of scenarios/features is not 
 
 ## Pre-requisites
 
-Make sure you've followed the main installation steps for this framework to get everything, including the base `behave` package, installed and configured into a new virtual environment. We'll use that as a base and then overwrite the standard `behave` package with one from a fork that implements parallelization.
+Make sure you've followed the [main installation steps for this framework](https://github.com/glenn-barker/web-bdd/blob/master/README.md) to get everything, including the base `behave` package, installed and configured into a new virtual environment. We'll use that as a base and then overwrite the standard `behave` package with one from a fork that implements parallelization.
 
 ## Install
 
