@@ -35,4 +35,4 @@ $ pipenv uninstall --all
 $ pipenv install
 ```
 
-Doing this won't touch the `Pipfile` or `Pipfile.lock` items at all and you will be back to a clean slate without any custom parallelization support.
+Doing this won't touch the `Pipfile` or `Pipfile.lock` items at all and you will be back to a clean slate without any custom parallelization support. Then, if you want parallelization support again later, simply re-run the `setup.py install` line from the installation instructions above.
