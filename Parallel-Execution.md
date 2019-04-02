@@ -16,7 +16,7 @@ Now go back into the `/web-bdd/behave-parallel/` directory that you cloned, find
 
 Now, when you run `behave` from your virtualenv, you will be executing the `behave-parallel` version, and you can specify additional params like so:
 
-`$ pipenv run behave --processes 4 --parallel-element feature`
+`$ pipenv run behave --processes 4 --parallel-element feature -D headless=true`
 
 ## Quirks with `behave-parallel`
 
