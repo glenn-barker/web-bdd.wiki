@@ -6,8 +6,9 @@ Make sure you've followed the [main installation steps for this framework](https
 
 ## Install
 
+From this project's root `web-bdd` directory:
+
 ```
-$ cd web-bdd
 $ git clone -b eparallel https://github.com/xrg/behave-parallel.git
 $ cd behave-parallel
 $ pipenv run python setup.py install
