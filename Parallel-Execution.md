@@ -19,8 +19,19 @@ With the above `behave-parallel` fork installed over top of the base `behave` mo
 
 `$ pipenv run behave --processes 4 --parallel-element feature -D headless=true`
 
-## Quirks with `behave-parallel`
+## Quirks with running `behave` in parallel
 
-`behave-parallel` is not entirely bug free so that's why I recommend keeping a backup of the official `behave` branch. (And also why I would like to modify this whole process with a script that can install `behave-parallel` as a separate virtualenv package instead of overwriting existing packages.)
+The `behave-parallel` fork we install over top of the base `behave` package is not entirely bug free and has a few quirks.
 
 For instance, when running tests in parallel, even though all functionality will execute as you'd expect, the final output summary may falsely mark your steps/scenarios/features as **untested** rather than the expected **passed** or **failed**. For this reason, I don't recommend relying on the standard `behave` test results output for this and instead recommend using a custom logging / test results reporting mechanism when running tests in parallel.
+
+## Uninstall
+
+If you want to uninstall the unofficial `behave-parallel` fork and revert back to the official master `behave` branch, the easiest way is to simply reset your virtual environment:
+
+```
+$ pipenv uninstall --all
+$ pipenv install
+```
+
+Doing this won't touch the `Pipfile` or `Pipfile.lock` items at all and you will be back to a clean slate without any custom parallelization support.
