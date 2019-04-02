@@ -10,7 +10,7 @@ $ git clone -b eparallel https://github.com/xrg/behave-parallel.git
 $ pipenv --venv
 ```
 
-Take note of the resulting directory path from the last command. Navigate to that directory and from there go into `/Lib/site-packages` where you should find your existing `behave` installation directory. **Make a backup of the `behave` directory here**.
+Take note of the resulting directory path from the last command. Navigate to that directory and from there go into `/Lib/site-packages/` where you should find your existing `behave` installation directory. **Make a backup of the `behave` directory here**.
 
 Now go back into the `/web-bdd/behave-parallel/` directory that you cloned, find the modified `behave` directory, and **copy it over to your virtualenv directory, replacing the default `behave` directory**.
 
