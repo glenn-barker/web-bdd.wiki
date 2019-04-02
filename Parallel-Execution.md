@@ -16,7 +16,7 @@ $ pipenv run python setup.py install
 
 ## Running
 
-With the above `behave-parallel` fork installed over top of the base `behave` module, you can now specify the `--processes` and `--parallel-element` cmd line args when running scenarios, e.g.:
+With the above `behave-parallel` fork installed over top of the base `behave` module, you can now specify the `--processes` and `--parallel-element` cmd line args when running tests, e.g.:
 
 `$ pipenv run behave --processes 4 --parallel-element feature -D headless=true`
 
