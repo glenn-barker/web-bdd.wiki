@@ -14,7 +14,7 @@ The code that is actually executed for each step is declared in a step definitio
 
 If you look within the `/features/steps/` directory you will see two `wikipedia_*_steps.py` modules which contain all of the step definitions used for the two example Wikipedia feature files.
 
-As a best practice, step definitions should be written as concisely as possible, ideally containing nothing more than simple class instantiations and function calls. Complex test and functional logic should not be written directly within the step definition and should instead be abstracted away.
+As a best practice, step definitions should be written as concisely as possible, ideally containing nothing more than simple class instantiations and function calls. Complex test and functional logic should not be written directly within the step definition and should instead be abstracted away. And you certainly do *not* want to include Selenium locators (XPath, CSS selectors, etc.) directly in your step definitions - use [Page Object Model](https://github.com/glenn-barker/web-bdd/wiki/Selenium#page-object-model-and-element-locators) instead!
 
 ## Test Setup and Fixtures
 The `/features/environment.py` module should contain all of the setup and teardown logic that needs to execute for the test framework. Things such as creating/destroying web browser instances, reading config files, generating mock test data, etc. should be defined here.
